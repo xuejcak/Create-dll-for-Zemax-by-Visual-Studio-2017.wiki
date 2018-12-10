@@ -4,8 +4,8 @@ This article explains (1) how to create a dll file that could be used by Zemax, 
 This tutorial and code are useful, but I can't guarantee they are efficient. K-correlation.c is used as an example, and changed to myK-correlation.cpp.
 
 # Reference
-- https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-dynamic-link-library-cpp?view=vs-2017
-- https://customers.zemax.com/os/resources/learn/knowledgebase/how-to-compile-a-user-defined-surface  
+- [Walkthrough: Create and use your own Dynamic Link Library (C++)](https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-dynamic-link-library-cpp?view=vs-2017)
+- [How to Compile a User-Defined Surface](https://customers.zemax.com/os/resources/learn/knowledgebase/how-to-compile-a-user-defined-surface)  
 In fact, I will just unify the two references, because the second reference is based on Visual C++ 6, and make some necessary changes for the source file.
 
 # Prerequisites
@@ -27,7 +27,7 @@ Microsoft Visual Studio 2017 should be installed with **Desktop development with
 1. Select **Build** > **Configuration Manager**, Choose **Release** replacing **Debug**.
 1. Copy the **K-correlation.c** contents in the new file **myK-correlation.cpp**.
 1. Folowing headers are included, which should replace the initial form.  
-`#include <stdlib.h>  
+<code>#include <stdlib.h>  
 #include <string.h>  
 #include <stdio.h>  
 #include <cmath>  
@@ -35,5 +35,5 @@ Microsoft Visual Studio 2017 should be installed with **Desktop development with
 #include <Windows.h>  
 #include <iomanip>  
 #include <map>  
-#include <random>`
+#include <random></code>
 1. Select **Build** > **Build Solution** or **Rebuild solution** to create **myK-correlation.dll** file, in the directory of **myK-correlation/Release**.
