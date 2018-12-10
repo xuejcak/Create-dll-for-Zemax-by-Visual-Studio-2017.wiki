@@ -26,14 +26,14 @@ Microsoft Visual Studio 2017 should be installed with **Desktop development with
 1. Select **Code Generation** under **Configuration Properties** > **C/C++**, in the drop-down of **Enable Parallel Code Generation**, select **Yes (/Qpar)**.
 1. Select **Build** > **Configuration Manager**, Choose **Release** replacing **Debug**.
 1. Copy the **K-correlation.c** contents in the new file **myK-correlation.cpp**.
-1. Folowing headers are included, which should replace the initial form.
-`#include <stdlib.h>
-#include <string.h>
-#include <stdio.h>
-#include <cmath>
-#include <iostream>
-#include <Windows.h>
-#include <iomanip>
-#include <map>
+1. Folowing headers are included, which should replace the initial form.  
+`#include <stdlib.h>  
+#include <string.h>  
+#include <stdio.h>  
+#include <cmath>  
+#include <iostream>  
+#include <Windows.h>  
+#include <iomanip>  
+#include <map>  
 #include <random>`
 1. Select **Build** > **Build Solution** or **Rebuild solution** to create **myK-correlation.dll** file, in the directory of **myK-correlation/Release**.
